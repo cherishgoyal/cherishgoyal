@@ -415,56 +415,17 @@ def build_footer_svg() -> str:
 """
 
 
-def build_merged_prs_markdown(data: dict, max_rows: int = 10) -> tuple[str, int]:
-    pr_nodes = data["data"]["user"].get("pullRequests", {}).get("nodes", [])
-    public_prs = [p for p in pr_nodes if not p["repository"].get("isPrivate", False)]
-    public_prs.sort(key=lambda p: p.get("mergedAt") or "", reverse=True)
-    count = len(public_prs)
-    shown = public_prs[:max_rows]
-
-    if not shown:
-        return "_No public merged pull requests yet._", 0
-
-    lines = [
-        "| Status | Repository | Pull Request | Diff | Merged |",
-        "|---|---|---|---|---|",
-    ]
-    for p in shown:
-        repo_name = p["repository"]["nameWithOwner"]
-        repo_url = p["repository"]["url"]
-        title = p["title"].replace("|", "\\|").strip()
-        num = p["number"]
-        url = p["url"]
-        adds = p.get("additions", 0)
-        dels = p.get("deletions", 0)
-        merged_raw = p.get("mergedAt") or ""
-        try:
-            merged_fmt = datetime.fromisoformat(merged_raw.replace("Z", "+00:00")).strftime("%b %d, %Y")
-        except ValueError:
-            merged_fmt = merged_raw[:10]
-        badge = "![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square)"
-        lines.append(
-            f"| {badge} | [{repo_name}]({repo_url}) | [#{num} — {title}]({url}) | `+{adds} / -{dels}` | {merged_fmt} |"
-        )
-    return "\n".join(lines), count
-
-
-def update_readme_merged_prs(readme_path: Path, data: dict) -> bool:
+def update_readme_merged_pr_count(readme_path: Path, data: dict) -> bool:
     import re
     if not readme_path.exists():
         return False
-    table_md, count = build_merged_prs_markdown(data)
+    pr_nodes = data["data"]["user"].get("pullRequests", {}).get("nodes", [])
+    count = sum(1 for p in pr_nodes if not p["repository"].get("isPrivate", False))
     text = readme_path.read_text(encoding="utf-8")
-    updated = re.sub(
-        r"<!-- MERGED_PRS:START -->.*?<!-- MERGED_PRS:END -->",
-        f"<!-- MERGED_PRS:START -->\n{table_md}\n<!-- MERGED_PRS:END -->",
-        text,
-        flags=re.DOTALL,
-    )
     updated = re.sub(
         r"(https://img\.shields\.io/badge/Merged_PRs-)\d+(-8957E5)",
         rf"\g<1>{count}\g<2>",
-        updated,
+        text,
     )
     if updated != text:
         readme_path.write_text(updated, encoding="utf-8")
@@ -496,8 +457,8 @@ def main() -> int:
     (out_dir / "stats.svg").write_text(build_stats_svg(data), encoding="utf-8")
     (out_dir / "languages.svg").write_text(build_languages_svg(data), encoding="utf-8")
     (out_dir / "footer.svg").write_text(build_footer_svg(), encoding="utf-8")
-    changed_readme = update_readme_merged_prs(Path(args.readme), data)
-    print(f"Wrote 4 SVG assets to {out_dir} (README merged PRs updated: {changed_readme})")
+    changed_readme = update_readme_merged_pr_count(Path(args.readme), data)
+    print(f"Wrote 4 SVG assets to {out_dir} (README merged PR count updated: {changed_readme})")
     return 0
 
 

@@ -10,27 +10,13 @@
 [![Email](https://img.shields.io/badge/Email-cherishgoyal754%40gmail.com-0C131C?style=flat-square&logo=gmail&logoColor=34D399&labelColor=070B10)](mailto:cherishgoyal754@gmail.com)
 [![CARDWATCH](https://img.shields.io/badge/Live-CARDWATCH-064E3B?style=flat-square&logo=vercel&logoColor=6EE7B7&labelColor=070B10)](https://credit-blue.vercel.app)
 [![Cardopt](https://img.shields.io/badge/Live-Cardopt-064E3B?style=flat-square&logo=vercel&logoColor=6EE7B7&labelColor=070B10)](https://cardopt.vercel.app)
-[![Merged PRs](https://img.shields.io/badge/Merged_PRs-5-8957E5?style=flat-square&logo=github&logoColor=white&labelColor=070B10)](#merged-pull-requests)
+[![Merged PRs](https://img.shields.io/badge/Merged_PRs-5-8957E5?style=flat-square&logo=github&logoColor=white&labelColor=070B10)](https://github.com/search?q=author%3Acherishgoyal+is%3Apr+is%3Amerged&type=pullrequests)
 
 </div>
 
 <br />
 
-Computer Science undergraduate at **Bosscoder School of Technology** (Bangalore, India). I build **fintech intelligence tools**, **reliable full-stack web apps**, and **interactive scroll-driven interfaces** — and contribute fixes to open-source projects.
-
----
-
-### Merged Pull Requests
-
-<!-- MERGED_PRS:START -->
-| Status | Repository | Pull Request | Diff | Merged |
-|---|---|---|---|---|
-| ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square) | [cherishgoyal/cardwatch](https://github.com/cherishgoyal/cardwatch) | [#1 — Update repository links and testing instructions](https://github.com/cherishgoyal/cardwatch/pull/1) | `+12 / -2` | Dec 29, 2026 |
-| ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square) | [NextCommunity/NextCommunity.github.io](https://github.com/NextCommunity/NextCommunity.github.io) | [#744 — fix: prevent overlapping text in Developer Duel](https://github.com/NextCommunity/NextCommunity.github.io/pull/744) | `+220 / -56` | Dec 29, 2026 |
-| ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square) | [pranshu05/pgQuant](https://github.com/pranshu05/pgQuant) | [#152 — Fix EWMA forecast timing alignment](https://github.com/pranshu05/pgQuant/pull/152) | `+32 / -7` | Dec 27, 2026 |
-| ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square) | [pranshu05/pgQuant](https://github.com/pranshu05/pgQuant) | [#143 — fix: validate Fama-French factor buckets (#131)](https://github.com/pranshu05/pgQuant/pull/143) | `+85 / -6` | Dec 27, 2026 |
-| ![Merged](https://img.shields.io/badge/MERGED-8957E5?style=flat-square) | [pranshu05/pgQuant](https://github.com/pranshu05/pgQuant) | [#139 — fix(returns): reject duplicate symbol date prices](https://github.com/pranshu05/pgQuant/pull/139) | `+97 / -0` | Dec 26, 2026 |
-<!-- MERGED_PRS:END -->
+Computer Science undergraduate at **Bosscoder School of Technology** (Bangalore, India). I build **fintech intelligence tools**, **reliable full-stack web apps**, and **interactive scroll-driven interfaces** — prioritizing clear architecture, honest data, and sharp UI craft.
 
 ---
 

@@ -20,9 +20,12 @@ from pathlib import Path
 USERNAME = "cherishgoyal"
 GRAPHQL_QUERY = """
 query($login: String!) {
+  publicMergedPRs: search(query: "author:cherishgoyal is:pr is:merged is:public", type: ISSUE, first: 1) {
+    issueCount
+  }
   user(login: $login) {
     createdAt
-    repositories(first: 50, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
+    repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
       totalCount
       nodes {
         name
@@ -35,22 +38,6 @@ query($login: String!) {
     }
     allPublic: repositories(first: 1, ownerAffiliations: OWNER, privacy: PUBLIC) {
       totalCount
-    }
-    pullRequests(first: 30, states: MERGED, orderBy: {field: UPDATED_AT, direction: DESC}) {
-      totalCount
-      nodes {
-        number
-        title
-        url
-        mergedAt
-        additions
-        deletions
-        repository {
-          nameWithOwner
-          isPrivate
-          url
-        }
-      }
     }
     contributionsCollection {
       totalCommitContributions
@@ -419,8 +406,7 @@ def update_readme_merged_pr_count(readme_path: Path, data: dict) -> bool:
     import re
     if not readme_path.exists():
         return False
-    pr_nodes = data["data"]["user"].get("pullRequests", {}).get("nodes", [])
-    count = sum(1 for p in pr_nodes if not p["repository"].get("isPrivate", False))
+    count = int(data["data"]["publicMergedPRs"]["issueCount"])
     text = readme_path.read_text(encoding="utf-8")
     updated = re.sub(
         r"(https://img\.shields\.io/badge/Merged_PRs-)\d+(-8957E5)",

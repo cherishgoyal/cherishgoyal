@@ -2,14 +2,27 @@ name: Update Profile SVGs
 
 on:
   schedule:
-    - cron: '0 2 * * *'
+    # Auto-sync every 30 minutes to catch commits, issues, stars & merged PRs across all public repos
+    - cron: '*/30 * * * *'
+  push:
+    branches: ['main']
+    paths:
+      - 'scripts/generate_profile_svgs.py'
+      - '.github/workflows/update-stats.yml'
+  repository_dispatch:
+    types: [profile-refresh]
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-stats
+  cancel-in-progress: false
+
 jobs:
   refresh-svgs:
+    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -20,19 +33,20 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Regenerate profile SVG cards
+      - name: Regenerate profile SVG cards and merged PR badge count
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/generate_profile_svgs.py --out-dir assets --readme README.md
 
-      - name: Commit updated SVGs if changed
+      - name: Commit updated stats only if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add assets/*.svg README.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore(stats): refresh profile SVG metrics"
+            git commit -m "chore(stats): auto-refresh profile metrics"
+            git pull --rebase --autostash origin main
             git push origin main
           else
-            echo "No stat changes to commit."
+            echo "No metric changes to commit."
           fi

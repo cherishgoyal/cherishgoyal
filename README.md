@@ -10,7 +10,7 @@
 [![Email](https://img.shields.io/badge/Email-cherishgoyal754%40gmail.com-0C131C?style=flat-square&logo=gmail&logoColor=34D399&labelColor=070B10)](mailto:cherishgoyal754@gmail.com)
 [![CARDWATCH](https://img.shields.io/badge/Live-CARDWATCH-064E3B?style=flat-square&logo=vercel&logoColor=6EE7B7&labelColor=070B10)](https://credit-blue.vercel.app)
 [![Cardopt](https://img.shields.io/badge/Live-Cardopt-064E3B?style=flat-square&logo=vercel&logoColor=6EE7B7&labelColor=070B10)](https://cardopt.vercel.app)
-[![Merged PRs](https://img.shields.io/badge/Merged_PRs-5-8957E5?style=flat-square&logo=github&logoColor=white&labelColor=070B10)](https://github.com/search?q=author%3Acherishgoyal+is%3Apr+is%3Amerged&type=pullrequests)
+[![Merged PRs](https://img.shields.io/badge/Merged_PRs-5-8957E5?style=flat-square&logo=github&logoColor=white&labelColor=070B10)](https://github.com/search?q=author%3Acherishgoyal+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests)
 
 </div>
 
@@ -78,7 +78,7 @@ Computer Science undergraduate at **Bosscoder School of Technology** (Bangalore,
 </p>
 
 <p align="center">
-  <sub>Self-hosted vector cards regenerated daily via <a href="https://github.com/cherishgoyal/cherishgoyal/blob/main/.github/workflows/update-stats.yml">GitHub Actions</a> from live GitHub GraphQL data.</sub>
+  <sub>Auto-refreshed every 30 min via <a href="https://github.com/cherishgoyal/cherishgoyal/blob/main/.github/workflows/update-stats.yml">GitHub Actions</a> from live GitHub GraphQL data (commits only when metrics change).</sub>
 </p>
 
 <br />

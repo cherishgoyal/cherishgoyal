@@ -16,7 +16,7 @@
 
 <br />
 
-Computer Science undergraduate at **Bosscoder School of Technology** (Bangalore, India). I build **fintech intelligence tools**, **reliable full-stack web apps**, and **interactive scroll-driven interfaces** — prioritizing clear architecture, honest data, and sharp UI craft.
+I build **fintech intelligence tools**, **reliable full-stack web apps**, and **interactive scroll-driven interfaces** — prioritizing clear architecture, honest data, and sharp UI craft.
 
 ---
 

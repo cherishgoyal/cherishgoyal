@@ -66,20 +66,6 @@ I build **fintech intelligence tools**, **reliable full-stack web apps**, and **
 
 ---
 
-### GitHub Activity
-
-<p align="center">
-  <img src="./assets/stats.svg" alt="GitHub Activity Stats for cherishgoyal" width="100%" />
-</p>
-
-<p align="center">
-  <img src="./assets/languages.svg" alt="Top Languages across cherishgoyal's original public repositories" width="100%" />
-</p>
-
-<p align="center">
-  <sub>Auto-refreshed every 30 min via <a href="https://github.com/cherishgoyal/cherishgoyal/blob/main/.github/workflows/update-stats.yml">GitHub Actions</a> from live GitHub GraphQL data (commits only when metrics change).</sub>
-</p>
-
 <br />
 
 <div align="center">

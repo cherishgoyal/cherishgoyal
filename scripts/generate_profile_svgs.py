@@ -147,7 +147,7 @@ def build_banner_svg() -> str:
       <text x="82" y="28" font-family="{FONT_MONO}" font-size="12.5" font-weight="600" fill="#94A3B8" letter-spacing="1.6">BANGALORE, INDIA · B.TECH CSE @ BOSSCODER SCHOOL OF TECHNOLOGY</text>
     </g>
 
-    <text x="64" y="176" font-family="{FONT_SANS}" font-size="60" font-weight="800" fill="url(#name-grad)" letter-spacing="-1.6">Cherish Goyal<tspan fill="#10B981">.</tspan></text>
+    <text x="64" y="176" font-family="{FONT_SANS}" font-size="60" font-weight="800" fill="url(#name-grad)" letter-spacing="-1.6">Cherish Goyal</text>
     <text x="66" y="218" font-family="{FONT_SANS}" font-size="21" font-weight="400" fill="#CBD5E1" letter-spacing="-0.2">Building reliable web apps, fintech tools &amp; interactive interfaces.</text>
 
     <!-- Bottom pill tags -->

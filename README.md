@@ -53,7 +53,6 @@ Computer Science undergraduate at **Bosscoder School of Technology** (Bangalore,
 | Repository | Description | Links |
 |---|---|---|
 | **[portfolio](https://github.com/cherishgoyal/portfolio)** | Personal developer portfolio with light/dark theme toggle, project filters, and quick navigation. | [Live ↗](https://cherishgoyal.github.io/portfolio/) · [Repo](https://github.com/cherishgoyal/portfolio) |
-| **[web-dev-lab](https://github.com/cherishgoyal/web-dev-lab)** | B.Tech CSE Web Development Lab (P1–P14) covering Git workflows, semantic HTML, design tokens, CSS Grid &amp; Flexbox. | [Repo](https://github.com/cherishgoyal/web-dev-lab) |
 
 ---
 

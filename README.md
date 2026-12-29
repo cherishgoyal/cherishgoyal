@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://cherishgoyal.github.io/portfolio/">
-  <img src="./assets/banner.svg" alt="Cherish Goyal — Building reliable web apps, fintech tools & interactive interfaces" width="100%" />
+  <img src="./assets/hero-banner.svg" alt="Cherish Goyal — Building reliable web apps, fintech tools & interactive interfaces" width="100%" />
 </a>
 
 <br />

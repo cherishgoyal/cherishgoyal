@@ -439,7 +439,7 @@ def main() -> int:
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    (out_dir / "banner.svg").write_text(build_banner_svg(), encoding="utf-8")
+    (out_dir / "hero-banner.svg").write_text(build_banner_svg(), encoding="utf-8")
     (out_dir / "stats.svg").write_text(build_stats_svg(data), encoding="utf-8")
     (out_dir / "languages.svg").write_text(build_languages_svg(data), encoding="utf-8")
     (out_dir / "footer.svg").write_text(build_footer_svg(), encoding="utf-8")

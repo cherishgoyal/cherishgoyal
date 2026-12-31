@@ -10,7 +10,7 @@
 [![Email](https://img.shields.io/badge/Email-cherishgoyal754%40gmail.com-0C131C?style=flat-square&logo=gmail&logoColor=34D399&labelColor=070B10)](mailto:cherishgoyal754@gmail.com)
 [![CARDWATCH](https://img.shields.io/badge/Live-CARDWATCH-064E3B?style=flat-square&logo=vercel&logoColor=6EE7B7&labelColor=070B10)](https://credit-blue.vercel.app)
 [![Cardopt](https://img.shields.io/badge/Live-Cardopt-064E3B?style=flat-square&logo=vercel&logoColor=6EE7B7&labelColor=070B10)](https://cardopt.vercel.app)
-[![Merged PRs](https://img.shields.io/badge/Merged_PRs-6-8957E5?style=flat-square&logo=github&logoColor=white&labelColor=070B10)](https://github.com/search?q=author%3Acherishgoyal+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests)
+[![Merged PRs](https://img.shields.io/badge/Merged_PRs-8-8957E5?style=flat-square&logo=github&logoColor=white&labelColor=070B10)](https://github.com/search?q=author%3Acherishgoyal+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests)
 
 </div>
 
@@ -53,6 +53,27 @@ I build **fintech intelligence tools**, **reliable full-stack web apps**, and **
 | Repository | Description | Links |
 |---|---|---|
 | **[portfolio](https://github.com/cherishgoyal/portfolio)** | Personal developer portfolio with light/dark theme toggle, project filters, and quick navigation. | [Live ↗](https://cherishgoyal.github.io/portfolio/) · [Repo](https://github.com/cherishgoyal/portfolio) |
+
+---
+
+### Open-source Contributions
+
+<!-- contribution-report:start -->
+**10 external PRs · 7 merged · 3 open · 0 closed without merge**
+
+| Project | Contribution | Status |
+|---|---|---|
+| pgQuant | [#211 — Newey-West HAC standard errors](https://github.com/pranshu05/pgQuant/pull/211) | Merged |
+| One-File-Tools | [#1100 — API retry simulator](https://github.com/praveenscience/One-File-Tools/pull/1100) | Open |
+| crushml-rs | [#53 — Contributor onboarding](https://github.com/yashmehla/crushml-rs/pull/53) | Open |
+| pgQuant | [#207 — Black-Litterman covariance fix](https://github.com/pranshu05/pgQuant/pull/207) | Merged |
+| pgQuant | [#205 — Rolling VaR and ES optimization](https://github.com/pranshu05/pgQuant/pull/205) | Merged |
+| NextCommunity.github.io | [#744 — Developer Duel text overlap fix](https://github.com/NextCommunity/NextCommunity.github.io/pull/744) | Merged |
+| pgQuant | [#152 — EWMA forecast timing](https://github.com/pranshu05/pgQuant/pull/152) | Merged |
+| One-File-Tools | [#966 — CSS converter zero-value fix](https://github.com/praveenscience/One-File-Tools/pull/966) | Open |
+| pgQuant | [#143 — Fama-French bucket validation](https://github.com/pranshu05/pgQuant/pull/143) | Merged |
+| pgQuant | [#139 — Duplicate symbol-date price validation](https://github.com/pranshu05/pgQuant/pull/139) | Merged |
+<!-- contribution-report:end -->
 
 ---
 
